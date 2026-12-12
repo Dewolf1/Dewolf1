@@ -21,7 +21,7 @@ I'm passionate about **AI engineering, full-stack development, and building real
 - 🤖 Building LLM-powered applications, AI agents and voice systems
 - 🌐 Developing full-stack applications and scalable backend services
 - 🚀 Founder of [Jenwin](https://jenw.in)
-- 🏆 Delhi AI Grind Hackathon — Healthcare Track Winner
+- 🏆 Delhi AI Grind Hackathon — Herlyy Healthcare Track Winner
 - 🌍 Open source contributor and continuous learner
 
 ---
@@ -36,7 +36,7 @@ I'm passionate about **AI engineering, full-stack development, and building real
 
 - **[InAmigos Foundation Chatbot](https://github.com/Dewolf1/ChatBot_InAmigosFoundation)** — Intelligent support chatbot with FAQ retrieval and grounded LLM responses.
 
-- **Herlyy** — AI companion for women's health and winner of the Delhi AI Grind Healthcare Track.
+- **[Herlyy](https://github.com/Deepash2004/Herlyy_Mobile_app)** — AI companion for women's health and winner of the Delhi AI Grind Healthcare Track.
 
 ---
 
