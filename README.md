@@ -38,7 +38,7 @@ I'm passionate about **AI engineering, full-stack development, and building real
 
 - **[Herlyy](https://github.com/Deepash2004/Herlyy_Mobile_app)** — AI companion for women's health and winner of the Delhi AI Grind Healthcare Track.
 
-- **[Herlyy](https://github.com/Dewolf1/Code-Clashers)** — Win a clan war with code - A Competitive Programming Place.
+- **[Code Clashers](https://github.com/Dewolf1/Code-Clashers)** — Win a clan war with code - A Competitive Programming Place.
 ---
 
 ## 🛠️ Tech Stack
